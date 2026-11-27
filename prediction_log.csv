@@ -295,3 +295,4 @@ Datum,Coin,Kurs_Damals,Signal,FearGreed,Datenquelle,Target_Horizon
 2026-11-20 18:02:17,Solana,63.0,VORSICHT,12.0,7 Tage,Binance Spot REST API
 2026-11-20 18:02:17,Cardano,0.12706999480724335,VORSICHT,12.0,7 Tage,Binance Spot REST API
 2026-11-20 18:02:17,Ethereum,1488.3399658203125,VORSICHT,12.0,7 Tage,Binance Spot REST API
+2026-11-27 20:25:21,Bitcoin,54762.171875,HALTEN,12.0,7 Tage,Binance Spot REST API
